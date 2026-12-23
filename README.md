@@ -2,8 +2,8 @@
 
 Russian translation of all templates from [vaultwarden](https://github.com/dani-garcia/vaultwarden/blob/main/src/static/templates/)
 
-Base commit: [6ed6921](https://github.com/dani-garcia/vaultwarden/commit/6ed6921cc2b0e03b4d74189574d2a5e71c512e97)</br>
-Target version: [1.37.5](https://github.com/dani-garcia/vaultwarden/releases/tag/1.37.5)
+Base commit: [d9c15a5](https://github.com/dani-garcia/vaultwarden/commit/d9c15a57f626348db121e48341e2a4c6b56b5547)</br>
+Target version: [1.38.0](https://github.com/dani-garcia/vaultwarden/releases/tag/1.38.0)
 
 <details>
   <summary>Translation notes</summary>
